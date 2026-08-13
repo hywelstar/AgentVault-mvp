@@ -1,0 +1,6 @@
+{"timestamp":"2026-08-08T08:00:00Z","type":"session_meta","payload":{"id":"demo-session-001","timestamp":"2026-08-08T08:00:00Z","cwd":"/work/demo","cli_version":"0.99.0","originator":"codex_cli_rs"}}
+{"timestamp":"2026-08-08T08:00:01Z","type":"response_item","payload":{"type":"message","role":"user","content":[{"type":"input_text","text":"The sensor fails after reboot"}]}}
+{"timestamp":"2026-08-08T08:00:02Z","type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"dmesg\"}"}}
+{"timestamp":"2026-08-08T08:00:03Z","type":"response_item","payload":{"type":"function_call_output","output":"Unknown symbol iio_triggered_buffer_setup_ext"}}
+{"timestamp":"2026-08-08T08:00:04Z","type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"The IIO triggered buffer dependency is missing."}]}}
+
